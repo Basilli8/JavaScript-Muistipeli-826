@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muistipeli</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Muistipeli</h1>
+
+<div class="controls">
+
+<select id="cardCount">
+<option value="8">8 korttia</option>
+<option value="12">12 korttia</option>
+<option value="16">16 korttia</option>
+</select>
+
+<select id="themeSelect">
+<option value="fruits">Hedelmät</option>
+<option value="dogs">Koirat</option>
+</select>
+
+<button id="startGame">Aloita peli</button>
+<button id="restartGame">Restart</button>
+
+</div>
+
+<div class="stats">
+<div>Yritykset: <span id="moves">0</span></div>
+<div>Aika: <span id="timer">0</span></div>
+<div>Pisteet: <span id="score">0</span></div>
+</div>
+
+<div id="game-board"></div>
+
+<script type="module" src="game.js"></script>
+
+</body>
+</html>
